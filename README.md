@@ -195,3 +195,7 @@ ruff check trepan tests examples && ruff format --check trepan tests examples
 * J. R. Quinlan. *C4.5: Programs for Machine Learning*. Morgan Kaufmann, 1993.
 * B. W. Silverman. *Density Estimation for Statistics and Data Analysis*. Chapman and
   Hall, 1986.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
